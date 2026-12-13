@@ -249,38 +249,6 @@ body {
 }
 
 
-/* =====================================*/
-/* REGOLE DATI CHIAVE                 */
-/* ===================================*/
-
-.dati-rilevanti {
-    display: grid;
-    grid-template-columns: repeat(3, 1fr);
-    gap: 20px;
-    margin-top: 30px;
-    text-align: center;
-}
-
-.dati-rilevanti div {
-    background-color: var(--verde);
-    color: white;
-    padding: 25px 15px;
-    border-radius: 8px;
-    font-size: 15px;
-    line-height: 1.4;
-}
-
-.dati-rilevanti span {
-    display: block;
-    font-size: 40px;
-    font-weight: bold;
-    margin-bottom: 5px;
-}
-
-.nota-gri {
-    font-style: italic;
-    color: var(--testo);
-}
 
 
 /* ========================================= */
@@ -501,8 +469,6 @@ body {
     .contenitore-ambienti { flex-direction: column; gap: 15px; margin-top: 20px; }
     .ambiente-box, .ambiente-box:last-child { flex: none; width: 100%; padding: 18px; }
 
-    .dati-rilevanti { grid-template-columns: 1fr; }
-
     .bilancio-box { width: calc(100% - 30px); max-width: 400px; padding: 25px 18px; margin: 0 auto 30px; }
     .bilancio-box h2 { font-size: 22px; }
     .download-button { width: 100%; padding: 13px 15px; }
@@ -529,7 +495,12 @@ body {
     .descr-proprietario p, .sezione-testo p { font-size: 14px; }
     .ambiente-box { padding: 15px; }
     .bilancio-box { padding: 20px 15px; }
+
 }
+
+/* ======================*/
+/* REGOLE DATI RILEVANTI */
+/* ====================*/
 .dati-rilevanti {
     display: grid;
     grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
@@ -539,10 +510,13 @@ body {
 }
 
 .dati-rilevanti div {
+    background-color: #f7fbf8;
+    border: 1px solid #e2efe5;
+    border-radius: 8px;
     padding: 1.25rem 1rem;
-    border-top: 3px solid #7b1113;
     line-height: 1.4;
 }
+
 
 .dati-rilevanti span {
     display: block;
